@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Example configuration file -->
+    <!-- Copy this file to Config.plist and fill in your own values -->
+    
+    <!-- API Keys -->
+    <key>APIKey</key>
+    <string>YOUR_API_KEY_HERE</string>
+    
+    <!-- Server URLs -->
+    <key>BaseURL</key>
+    <string>https://api.example.com</string>
+    
+    <!-- Feature Flags -->
+    <key>EnableDebugLogging</key>
+    <false/>
+    
+    <!-- User Preferences -->
+    <key>DefaultMIDIBufferSize</key>
+    <integer>1024</integer>
+</dict>
+</plist>

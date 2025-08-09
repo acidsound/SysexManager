@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		940EA1B72E46512300FFCA20 /* CoreMIDI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 940EA1B62E46512300FFCA20 /* CoreMIDI.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		940EA1992E4650A300FFCA20 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,11 +31,25 @@
 		940EA18B2E4650A100FFCA20 /* SysexManager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SysexManager.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		940EA1982E4650A300FFCA20 /* SysexManagerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SysexManagerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		940EA1A22E4650A300FFCA20 /* SysexManagerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SysexManagerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		940EA1B62E46512300FFCA20 /* CoreMIDI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMIDI.framework; path = System/Library/Frameworks/CoreMIDI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		9438FD5C2E46710500D0FA11 /* Exceptions for "SysexManager" folder in "SysexManager" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 940EA18A2E4650A100FFCA20 /* SysexManager */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		940EA18D2E4650A100FFCA20 /* SysexManager */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				9438FD5C2E46710500D0FA11 /* Exceptions for "SysexManager" folder in "SysexManager" target */,
+			);
 			path = SysexManager;
 			sourceTree = "<group>";
 		};
@@ -52,6 +70,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				940EA1B72E46512300FFCA20 /* CoreMIDI.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +97,7 @@
 				940EA18D2E4650A100FFCA20 /* SysexManager */,
 				940EA19B2E4650A300FFCA20 /* SysexManagerTests */,
 				940EA1A52E4650A300FFCA20 /* SysexManagerUITests */,
+				940EA1B52E46512200FFCA20 /* Frameworks */,
 				940EA18C2E4650A100FFCA20 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +110,14 @@
 				940EA1A22E4650A300FFCA20 /* SysexManagerUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		940EA1B52E46512200FFCA20 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				940EA1B62E46512300FFCA20 /* CoreMIDI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -400,6 +428,9 @@
 				DEVELOPMENT_TEAM = CJAKWGCMPD;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SysexManager/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Sysex manager";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -428,6 +459,9 @@
 				DEVELOPMENT_TEAM = CJAKWGCMPD;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SysexManager/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Sysex manager";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
